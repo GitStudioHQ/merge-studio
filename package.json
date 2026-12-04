@@ -482,6 +482,6 @@
     "vscode-diff": "3.0.1"
   },
   "overrides": {
-    "dompurify": "3.4.17"
+    "dompurify": "3.5.1"
   }
 }
